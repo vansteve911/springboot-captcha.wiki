@@ -85,7 +85,7 @@ captcha-mobile.region={阿里云短信region}
 captcha-mobile.accessKeyId={阿里云短信key}
 captcha-mobile.accessKeySecret={阿里云短信secret}
 captcha-mobile.expireSeconds={缓存过期秒数}
-# img captcha config
+# 图片验证码配置
 captcha-mobile.codeLength={验证码长度}
 captcha-img.width={图片验证码宽度像素}
 captcha-img.height={图片验证码高度像素}
