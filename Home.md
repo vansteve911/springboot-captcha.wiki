@@ -1,7 +1,7 @@
 springboot-captcha
 --
 
-基于SpringBoot的图片&短信（基于阿里云）的验证码方案封装。
+基于SpringBoot的图片&短信（基于[阿里云](https://help.aliyun.com/document_detail/59210.html)）的验证码方案封装。
 
 # 基本需求
 
